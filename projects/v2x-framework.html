@@ -31,6 +31,7 @@
     <section>
       <h2>How it is built</h2>
       <ul class="points">
+        <li>An ASN.1 compiler and UPER codec written from scratch, generating C++ and Java code, rather than relying on a commercial ASN.1 toolchain.</li>
         <li>Transceivers with pluggable gates and forwarders, configured per use case from a plain configuration file.</li>
         <li>A hardware layer for communication units from several vendors, including Cohda, NEC Linkbird and Siemens, so the same application runs on different roadside units.</li>
         <li>Message libraries from the ETSI standards in several versions: CAM, DENM, CPM, MAPEM/SPATEM, SREM, MCM and the ITS containers, with UPER encoding and XML/JSON views.</li>
@@ -39,6 +40,14 @@
         <li>Tools for field work and testing: message tester, decoder and random message generator, pcap parser, sniffer, GPS tools and a CPM fragmenter.</li>
         <li>A multi-module Maven build with a GitLab CI pipeline that generates, tests and publishes the libraries.</li>
       </ul>
+    </section>
+
+    <section>
+      <h2>From the lab to the street</h2>
+      <p>I built the framework during ten years at DLR's Institute of Transportation Systems and later had product responsibility for it within the Urban-Drive product family: product strategy, weighing the requirements of the research teams that depended on it, and release planning.</p>
+      <p>It did not stay in the lab: the framework is deployed on the roadside units of the Testfeld Niedersachsen, the test field for automated and connected driving in Lower Saxony, where it is in use today.</p>
+      <p>It grew out of research on cooperative and automated driving, including the EU projects MAVEN, TransAID and Air2X. I designed traffic-light control algorithms and deployed them at real intersections (VITAL, AGLOSA), one of them in China, and ran live demos with autonomous vehicles.</p>
+      <p>The framework was presented at the 27th ITS World Congress in Hamburg in 2021: <a href="https://elib.dlr.de/144827/1/ITSHamburg2021_V2XFramework_FINAL_version.pdf">DLR V2X Software Framework: A CCU-agnostic solution for transceiving V2X messages</a> (PDF).</p>
     </section>
 
     <section>
