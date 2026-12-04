@@ -47,7 +47,10 @@ body {
   background-size: 56px 56px;
   -webkit-mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
   mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+  /* drifts slowly to the south-east, one 56px cell per cycle (no seam); the mask stays put */
+  animation: grid-drift 8s linear infinite;
 }
+@keyframes grid-drift { to { background-position: 56px 56px; } }
 .aurora::after {
   content: "";
   position: absolute;
@@ -88,7 +91,7 @@ body {
   75%  { transform: translate(-65%, -55%) scale(1.2) rotate(15deg); opacity: 0.9; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .aurora i { animation: none; }
+  .aurora i, .aurora::before { animation: none; }
   html { scroll-behavior: auto; }
 }
 
